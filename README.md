@@ -26,13 +26,13 @@ The dashboard provides a multi-faceted approach to analyzing e-commerce review d
 
 ## 🛠️ Technology Stack
 
-  * **Web Framework:**([https://streamlit.io/](https://streamlit.io/)) 
-  * **Database:**(https://duckdb.org/) 
-  * **Data Manipulation:** [Pandas](https://pandas.pydata.org/) 
-  * **NLP & Sentiment Analysis:**
-      * ([https://huggingface.co/docs/transformers/index](https://huggingface.co/docs/transformers/index)) (using the `cardiffnlp/twitter-roberta-base-sentiment` model) 
-      * (https://github.com/yangheng95/PyABSA) for Aspect-Based Sentiment Analysis 
-  * **Data Visualization:** [Altair](https://altair-viz.github.io/), [Plotly](https://plotly.com/python/), [Matplotlib](https://matplotlib.org/),([https://github.com/amueller/word\_cloud](https://github.com/amueller/word_cloud)) 
+* **Web Framework:** [Streamlit](https://streamlit.io/)
+* **Database:** [DuckDB](https://duckdb.org/)
+* **Data Manipulation:** [Pandas](https://pandas.pydata.org/)
+* **NLP & Sentiment Analysis:**
+  * [Hugging Face Transformers](https://huggingface.co/docs/transformers/index) (using the `cardiffnlp/twitter-roberta-base-sentiment` model)
+  * [PyABSA](https://github.com/yangheng95/PyABSA) for Aspect-Based Sentiment Analysis
+* **Data Visualization:** [Altair](https://altair-viz.github.io/), [Plotly](https://plotly.com/python/), [Matplotlib](https://matplotlib.org/), [WordCloud](https://github.com/amueller/word_cloud)
 
 -----
 
@@ -47,28 +47,25 @@ Follow these instructions to set up and run the project locally.
 
 ### Installation & Setup
 
-1.  \*\*Clone the repository:\*\*bash
-    git clone [https://github.com/wxxthiq/SA-Amazon-Reviews.git](https://www.google.com/search?q=https://github.com/wxxthiq/SA-Amazon-Reviews.git)
-    cd SA-Amazon-Reviews
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/wxxthiq/SA-Amazon-Reviews.git
+   cd SA-Amazon-Reviews
+   ```
 
-    ```
-    
-    ```
+2. **Create and activate a virtual environment (recommended):**
 
-2.  **Create and activate a virtual environment (recommended):**
+   * **On macOS/Linux:**
+     ```bash
+     python3 -m venv venv
+     source venv/bin/activate
+     ```
 
-      * **On macOS/Linux:**
-        ```bash
-        python3 -m venv venv
-        source venv/bin/activate
-        ```
-      * **On Windows:**
-        ```bash
-        python -m venv venv
-        ```
-
-    .\\venv\\Scripts\\activate
-    \`\`\`
+   * **On Windows:**
+     ```bash
+     python -m venv venv
+     .\venv\Scripts\activate
+     ```
 
 3.  **Install the required dependencies:**
 
